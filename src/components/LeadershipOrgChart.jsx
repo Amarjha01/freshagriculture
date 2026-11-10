@@ -486,7 +486,7 @@ export default function LeadershipOrgChart({ teamMembers = [] }) {
   const generalManager = findLeader("general manager");
 
   const operationsHead = findLeader("operations head");
-  const itHead = findLeader("Data Analysis");
+  const itHead = findLeader("IT & Management Head");
 
   const construction = findLeader("Civil Department");
 
