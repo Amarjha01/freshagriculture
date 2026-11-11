@@ -254,7 +254,7 @@ const teamMembers = [
   {
     image: photos.gm,
     role: "General Manager",
-    name: "Aman Maurya",
+    name: "Aman Kumar",
     description:
       "Add the verified partner biography, area of expertise, and responsibilities here.",
     expertise: [],
