@@ -185,6 +185,15 @@ export default function Footer({
   <p>Growing a better future, together.</p>
 
   <p>
+    <Link
+      href="/privacy-policy"
+      rel="noopener noreferrer"
+      className=" text-[var(--footer-text)] transition-colors hover:text-[#16a34a]"
+    >
+      Privacy Policy
+    </Link>
+  </p>
+  <p>
     Designed & Developed by{" "}
     <a
       href="https://axeiro.com"
