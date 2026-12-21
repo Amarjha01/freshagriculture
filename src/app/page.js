@@ -41,14 +41,13 @@ import {
 
 import SiteShell from "@/components/SiteShell";
 import { FaCanadianMapleLeaf } from "react-icons/fa";
-import AnimatedDiya from "@/components/AnimatedDiya";
 
 const images = {
-  hero: "/Images/Warm Diwali Farmers Celebration.webp",
+  hero: "/Images/Fresh-Agriculture-Christmas-Hero-Golden.webp",
   // hero: "/Images/home-hero-right.png",
   heroLeft: "/Images/home-hero-left.png",
   farmer: "",
-  seedling: "/Images/Diwali Seedling Glow in Golden Light.webp",
+  seedling: "/Images/Fresh-Agriculture-Christmas-Sustainable-Growth.webp",
   // seedling: "/Images/Sunlit Seedling in Rich Soil.png",
   polyhouse: "/services/polyhouse Farming/Polyhouse Farm.png",
   hydroponics: "/services/Hydroponics/Hydroponics Farm.png",
@@ -573,10 +572,7 @@ useEffect(() => {
             className="absolute  inset-0 -z-20 h-full w-full object-cover"
           />
  <div className="pointer-events-none absolute -bottom-5  w-[min(70vw,390px)] opacity-40 sm:opacity-85">
-    <AnimatedDiya
-      className="w-full"
-      showSparks={true}
-    />
+   
   </div>
           
           {/* <div className="absolute inset-0 -z-10 bg-linear-to-r from-[#fbfaf4] via-[#fbfaf4]/95 to-[#fbfaf4]/20 sm:hidden" />
@@ -611,7 +607,7 @@ useEffect(() => {
               </motion.div>
               <motion.div variants={fadeUp}>
                 {/* <Eyebrow>Smart Farming · Sustainable Tomorrow</Eyebrow> */}
-                <span className="mb-2 text-[15px] font-bold uppercase tracking-[0.24em] text-amber-900">This Diwali</span>
+                <span className="mb-2 text-[15px] font-bold uppercase tracking-[0.24em] text-amber-900">This CHRISTMAS</span>
               </motion.div>
 
               {/* <motion.h1
@@ -642,7 +638,7 @@ useEffect(() => {
                 variants={fadeUp}
                 className="mt-5 max-w-115 text-sm leading-6 text-[#000000] sm:text-base sm:leading-7"
               >
-                May this Diwali bring new opportunities,
+                May this Christmas bring new opportunities,
                 happier harvests and a more sustainable
                 tomorrow for our farming communities.
               </motion.p>
