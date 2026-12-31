@@ -43,7 +43,7 @@ import SiteShell from "@/components/SiteShell";
 import { FaCanadianMapleLeaf } from "react-icons/fa";
 
 const images = {
-  hero: "/Images/Fresh-Agriculture-Christmas-Hero-Golden.webp",
+  hero: "/Images/Fresh-Agriculture-New-Year-2027.webp",
   // hero: "/Images/home-hero-right.png",
   heroLeft: "/Images/home-hero-left.png",
   farmer: "",
@@ -568,8 +568,8 @@ useEffect(() => {
 
           <img
             src={images.hero}
-            alt="Agricultural fields in natural sunlight"
-            className="absolute  inset-0 -z-20 h-full w-full object-cover"
+            alt="Happy New Year 2027 — Growing a Greener Tomorrow, with agricultural fields at sunrise"
+            className="absolute  inset-0 -z-20 h-full w-full object-cover object-top"
           />
  <div className="pointer-events-none absolute -bottom-5  w-[min(70vw,390px)] opacity-40 sm:opacity-85">
    
@@ -607,7 +607,7 @@ useEffect(() => {
               </motion.div>
               <motion.div variants={fadeUp}>
                 {/* <Eyebrow>Smart Farming · Sustainable Tomorrow</Eyebrow> */}
-                <span className="mb-2 text-[15px] font-bold uppercase tracking-[0.24em] text-amber-900">This CHRISTMAS</span>
+                <span className="mb-2 text-[15px] font-bold uppercase tracking-[0.24em] text-amber-900">Happy New Year 2027</span>
               </motion.div>
 
               {/* <motion.h1
@@ -638,7 +638,7 @@ useEffect(() => {
                 variants={fadeUp}
                 className="mt-5 max-w-115 text-sm leading-6 text-[#000000] sm:text-base sm:leading-7"
               >
-                May this Christmas bring new opportunities,
+                May the New Year bring new opportunities,
                 happier harvests and a more sustainable
                 tomorrow for our farming communities.
               </motion.p>
